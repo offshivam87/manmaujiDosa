@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Manmauji Dosa - Gorakhpur's Favorite Crispy Dosa Spot. Authentic South Indian food, fast service, affordable pricing.">
+    <meta name="keywords"
+        content="Dosa, Gorakhpur, Manmauji Dosa, South Indian food, cafe, restaurant, affordable DOSA">
+    <title>Manmauji Dosa | Authentic South Indian Restaurant in Gorakhpur</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#" class="brand">Manmauji <span>Dosa</span></a>
+
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#why-us" class="nav-link">Why Us</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#location" class="nav-link">Location</a>
+            </div>
+
+            <a href="#menu" class="btn btn-primary d-none-mobile">Order Now</a>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#menu" class="mobile-link">Menu</a>
+            <a href="#why-us" class="mobile-link">Why Us</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#location" class="mobile-link">Location</a>
+            <a href="#menu" class="btn btn-primary mobile-btn">Order Now</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="https://i.ibb.co/WjhDW8r/2149086051.jpg" alt="Delicious Dosa" class="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="container hero-content">
+                <div class="hero-badge animate-on-scroll">
+                    <i class="ph-fill ph-star"></i>
+                    <span>4.8 Rating (50+ Reviews)</span>
+                </div>
+                <h1 class="hero-title animate-on-scroll fade-up">Gorakhpur’s Favorite<br><span>Crispy Dosa Spot</span>
+                </h1>
+                <p class="hero-subtitle animate-on-scroll fade-up delay-1">Freshly made dosa, authentic chutney &
+                    sambhar, served hot with fast and friendly service.</p>
+
+                <div class="hero-features animate-on-scroll fade-up delay-2">
+                    <div class="feature-tag"><i class="ph ph-wallet"></i> ₹ Affordable</div>
+                    <div class="feature-tag"><i class="ph ph-rocket-launch"></i> Fast Service</div>
+                    <div class="feature-tag"><i class="ph ph-armchair"></i> Dine-In</div>
+                </div>
+
+                <div class="hero-actions animate-on-scroll fade-up delay-3">
+                    <a href="#menu" class="btn btn-primary btn-lg">View Menu</a>
+                    <a href="#location" class="btn btn-outline btn-lg text-white">Visit Us Today</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image animate-on-scroll fade-right">
+                        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1000&auto=format&fit=crop"
+                            alt="Manmauji Dosa Environment" class="rounded-image shadow-lg">
+                        <div class="experience-badge">
+                            <span class="number">100%</span>
+                            <span class="text">Authentic<br>Taste</span>
+                        </div>
+                    </div>
+                    <div class="about-content animate-on-scroll fade-left">
+                        <span class="section-subtitle">Our Story</span>
+                        <h2 class="section-title">Where Authentic Taste Meets Fast Service</h2>
+                        <p><strong>Manmauji Dosa</strong> is a beloved local restaurant in Gorakhpur known for serving
+                            delicious, crispy dosas prepared fresh every day.</p>
+                        <p>With friendly staff, quick service, and affordable pricing, it has become a favorite spot for
+                            students, families, and food lovers looking for authentic South Indian flavors.</p>
+                        <p>Whether you're stopping by for a quick bite or enjoying a meal with friends, Manmauji Dosa
+                            offers a warm and welcoming dining experience.</p>
+                        <a href="#menu" class="btn btn-secondary mt-xl">Explore Our Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu section bg-light" id="menu">
+            <div class="container text-center">
+                <span class="section-subtitle">Food Menu</span>
+                <h2 class="section-title">Our Popular Dosa Favorites</h2>
+
+                <div class="menu-grid">
+                    <!-- Menu Item 1 -->
+                    <div class="menu-card animate-on-scroll fade-up">
+                        <div class="menu-card-img">
+                            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=600&auto=format&fit=crop"
+                                alt="Classic Plain Dosa">
+                            <div class="menu-price">₹60</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Classic Plain Dosa</h3>
+                            <p>Golden, crispy, and perfectly roasted. Served with fresh coconut chutney and hot sambhar.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 2 -->
+                    <div class="menu-card animate-on-scroll fade-up delay-1">
+                        <div class="menu-card-img">
+                            <img src="https://i.ibb.co/wr6hWRSj/hq720.jpg" alt="Masala Dosa">
+                            <div class="menu-price">₹80</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Authentic Masala Dosa</h3>
+                            <p>Crispy dosa filled with our signature spiced potato masala. A true classic.</p>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 3 -->
+                    <div class="menu-card animate-on-scroll fade-up delay-2">
+                        <div class="menu-card-img">
+                            <img src="https://i.ibb.co/BKTjhghM/BUTTER-PANEER-CHEESE-MASALA-DOSA.jpg"
+                                alt="Butter Paneer Dosa">
+                            <div class="menu-price">₹120</div>
+                            <div class="menu-badge">Bestseller</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Butter Paneer Dosa</h3>
+                            <p>Rich and flavorful! Loaded with fresh paneer and roasted perfectly in pure butter.</p>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 4 -->
+                    <div class="menu-card animate-on-scroll fade-up">
+                        <div class="menu-card-img">
+                            <img src="https://i.ibb.co/wr6hWRSj/hq720.jpg" alt="Cheese Corn Dosa">
+                            <div class="menu-price">₹140</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Cheese Corn Dosa</h3>
+                            <p>A fusion delight with sweet corn and melted cheese inside a crispy dosa.</p>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 5 -->
+                    <div class="menu-card animate-on-scroll fade-up delay-1">
+                        <div class="menu-card-img">
+                            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=600&auto=format&fit=crop"
+                                alt="Mysore Masala Dosa">
+                            <div class="menu-price">₹110</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Mysore Masala Dosa</h3>
+                            <p>Spicy red chutney spread inside with potato filling, bringing the authentic Mysore
+                                flavor.</p>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 6 -->
+                    <div class="menu-card animate-on-scroll fade-up delay-2">
+                        <div class="menu-card-img">
+                            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=600&auto=format&fit=crop"
+                                alt="Idli Sambhar">
+                            <div class="menu-price">₹50</div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Soft Idli Sambhar</h3>
+                            <p>Soft and fluffy steamed rice cakes served dipped in delicious hot sambhar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-xl animate-on-scroll fade-up">
+                    <p class="mb-lg" style="color: var(--color-text-light);">And many more delicious varieties available
+                        at the cafe!</p>
+                    <a href="#location" class="btn btn-primary">Visit To Taste Everything</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-us section" id="why-us">
+            <div class="container">
+                <div class="text-center mb-xl">
+                    <span class="section-subtitle">Why Us</span>
+                    <h2 class="section-title">Why Choose Manmauji Dosa?</h2>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card animate-on-scroll fade-up">
+                        <div class="feature-icon">
+                            <i class="ph ph-cooking-pot"></i>
+                        </div>
+                        <h3 class="feature-title">Authentic Taste</h3>
+                        <p>Traditional dosa recipes made with high-quality, fresh ingredients for that perfect South
+                            Indian flavor.</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card animate-on-scroll fade-up delay-1">
+                        <div class="feature-icon">
+                            <i class="ph ph-clock-countdown"></i>
+                        </div>
+                        <h3 class="feature-title">Fast Service</h3>
+                        <p>Quick preparation so you never wait too long, making it perfect for hungry students and busy
+                            professionals.</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card animate-on-scroll fade-up delay-2">
+                        <div class="feature-icon">
+                            <i class="ph ph-currency-inr"></i>
+                        </div>
+                        <h3 class="feature-title">Affordable Meals</h3>
+                        <p>Delicious food that fits perfectly into every budget. Experience premium taste without the
+                            premium price tag.</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card animate-on-scroll fade-up delay-3">
+                        <div class="feature-icon">
+                            <i class="ph ph-users-three"></i>
+                        </div>
+                        <h3 class="feature-title">Friendly Environment</h3>
+                        <p>Welcoming staff and comfortable seating. A great casual place to hang out with friends and
+                            family.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="reviews section bg-light" id="reviews">
+            <div class="container text-center">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+
+                <div class="reviews-grid">
+                    <!-- Review 1 -->
+                    <div class="review-card animate-on-scroll fade-up">
+                        <div class="review-stars">
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="review-text">"Best quality food with fast service and great environment. The crispy
+                            dosa and fresh chutney are absolutely delicious! My go-to spot in Gorakhpur."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">RA</div>
+                            <div>
+                                <h4 class="reviewer-name">Rahul A.</h4>
+                                <span class="reviewer-type">Local Guide</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card animate-on-scroll fade-up delay-1">
+                        <div class="review-stars">
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="review-text">"Friendly staff and mouth-watering dosa. The pricing is very
+                            student-friendly. You get high-quality taste that easily beats other expensive restaurants."
+                        </p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">SK</div>
+                            <div>
+                                <h4 class="reviewer-name">Sneha K.</h4>
+                                <span class="reviewer-type">Student</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card animate-on-scroll fade-up delay-2">
+                        <div class="review-stars">
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                            <i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="review-text">"Totally amazing experience. Highly recommended. The butter paneer dosa
+                            is a must-try. Clean dining space and they serve the food smoking hot."</p>
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">PM</div>
+                            <div>
+                                <h4 class="reviewer-name">Priya M.</h4>
+                                <span class="reviewer-type">Food Blogger</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <div class="text-center mb-xl">
+                    <span class="section-subtitle">Visuals</span>
+                    <h2 class="section-title">A Glimpse of Manmauji Dosa</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item item-1 animate-on-scroll zoom-in">
+                        <img src="https://images.unsplash.com/photo-1589301760014-d929f39ce9b1?q=80&w=800&auto=format&fit=crop"
+                            alt="Crispy Dosa Close-up">
+                        <div class="gallery-overlay">
+                            <span>Crispy Perfection</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item item-2 animate-on-scroll zoom-in delay-1">
+                        <img src="https://images.unsplash.com/photo-1610190770524-8b64aeb8fb0c?q=80&w=600&auto=format&fit=crop"
+                            alt="Fresh Chutney and Sambhar">
+                        <div class="gallery-overlay">
+                            <span>Authentic Chutney</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item item-3 animate-on-scroll zoom-in delay-2">
+                        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=600&auto=format&fit=crop"
+                            alt="Restaurant Interior">
+                        <div class="gallery-overlay">
+                            <span>Welcoming Interior</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item item-4 animate-on-scroll zoom-in">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+                            alt="Dining Experience">
+                        <div class="gallery-overlay">
+                            <span>Great Environment</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item item-5 animate-on-scroll zoom-in delay-1">
+                        <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=800&auto=format&fit=crop"
+                            alt="Food Preparation">
+                        <div class="gallery-overlay">
+                            <span>Fresh Preparation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location section" id="location">
+            <div class="container">
+                <div class="location-wrapper">
+                    <div class="location-content animate-on-scroll fade-right">
+                        <span class="section-subtitle">Find Us</span>
+                        <h2 class="section-title">Visit Manmauji Dosa Today</h2>
+                        <p class="mb-lg">We are conveniently located in Gorakhpur with ample parking space. Drop by for
+                            authentic South Indian flavors!</p>
+
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="ph ph-map-pin"></i>
+                                </div>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>LGF Saket Enclave, Rajendra Nagar<br>Gorakhpur, Uttar Pradesh 273015</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="ph ph-clock"></i>
+                                </div>
+                                <div>
+                                    <h4>Working Hours</h4>
+                                    <p>Open Daily<br>Morning to 10:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="ph ph-phone"></i>
+                                </div>
+                                <div>
+                                    <h4>Contact</h4>
+                                    <p>Dine-in • Takeaway • Home Delivery</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://maps.google.com/?q=LGF+Saket+Enclave+Gorakhpur" target="_blank"
+                            class="btn btn-primary mt-lg">
+                            <i class="ph ph-navigation-arrow"></i> Get Directions
+                        </a>
+                    </div>
+
+                    <div class="location-map animate-on-scroll fade-left">
+                        <!-- Using a generic embed format. In real app, proper Google Maps iframe with API key or actual CID would be here -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14251.109866838891!2d83.3514781!3d26.7516881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39914488390cd3b7%3A0x8e83b0da6b83f!2sGorakhpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1683445831966!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <div class="container cta-content animate-on-scroll fade-up">
+                <h2>Craving Delicious Dosa?</h2>
+                <p>Visit Manmauji Dosa today and enjoy authentic South Indian flavors served hot and fresh right here in
+                    Gorakhpur.</p>
+                <div class="cta-buttons">
+                    <a href="#menu" class="btn btn-dark btn-lg">View Menu</a>
+                    <a href="https://maps.google.com/?q=LGF+Saket+Enclave+Gorakhpur" target="_blank"
+                        class="btn btn-outline btn-lg text-white">Get Directions</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Manmauji <span>Dosa</span></h3>
+                    <p>Gorakhpur's favorite spot for authentic, crispy dosa and delicious South Indian snacks.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <p>LGF Saket Enclave, Rajendra Nagar</p>
+                    <p>Gorakhpur, Uttar Pradesh 273015</p>
+                    <p class="mt-sm"><strong>Hours:</strong> Open Daily until 10 PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Manmauji Dosa. All rights reserved.</p>
+                <p>Designed with <i class="ph-fill ph-heart text-primary"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
